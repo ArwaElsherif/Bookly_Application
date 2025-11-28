@@ -1,6 +1,4 @@
 import 'package:flutter/material.dart';
-
-import '../../../../../core/theme/text_styles.dart';
 import 'custom_app_bar.dart';
 
 class HomeBodyView extends StatelessWidget {
