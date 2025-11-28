@@ -1,6 +1,5 @@
-import 'package:bookly_application/features/splash/presentation/views/splash_view.dart';
 import 'package:flutter/material.dart';
-import 'package:get/get_navigation/get_navigation.dart';
+import 'core/routing/app_router.dart';
 
 void main() {
   runApp(const BooklyApp());
@@ -12,11 +11,12 @@ class BooklyApp extends StatelessWidget {
   // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
-    return GetMaterialApp(
+    return MaterialApp.router(
+      routerConfig: AppRouter.router,
       theme: ThemeData.dark().copyWith(
         scaffoldBackgroundColor: const Color(0xff100B20),
       ),
-      home: SplashView(),
+      debugShowCheckedModeBanner: false,
     );
-    }
+  }
 }
