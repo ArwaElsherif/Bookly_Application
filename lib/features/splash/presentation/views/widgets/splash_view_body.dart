@@ -34,12 +34,7 @@ class _SplashViewBodyState extends State<SplashViewBody>
   }
 
   void navigateToHome() {
-    Future.delayed(const Duration(seconds: 3), () {
-      // Get.to(
-      //   () => const HomeView(),
-      //   transition: Transition.rightToLeftWithFade,
-      //   duration: kTransitionDuration,
-      // );
+    Future.delayed(const Duration(seconds: 5), () {
       if (!mounted) return;
       GoRouter.of(context).go(kHomeView);
     });
