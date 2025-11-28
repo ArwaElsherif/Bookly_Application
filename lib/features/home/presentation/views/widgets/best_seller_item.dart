@@ -2,6 +2,7 @@
 import 'package:bookly_application/features/home/presentation/views/widgets/custom_item.dart';
 import 'package:flutter/material.dart';
 import '../../../../../core/theme/text_styles.dart';
+import 'book_rating.dart';
 
 class BestSellerItem extends StatelessWidget {
 
@@ -42,7 +43,11 @@ class BestSellerItem extends StatelessWidget {
                         children: [
                           Text('199.9\$', style: AppTextStyles.title22),
                           Spacer(),
-                          
+                          BookRating(
+                            mainAxisAlignment: MainAxisAlignment.start,
+                            bookRating: 4.9,
+                            reviews: 2310,
+                          ),
                         ],
                       ),
                     ],
