@@ -1,8 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 import '../../../../../core/constants/assets.dart';
+import '../../../../../core/constants/constants.dart';
 import '../../../../../core/helper/animation_helper.dart';
 import 'sliding_text.dart';
-
 class SplashViewBody extends StatefulWidget {
   const SplashViewBody({super.key});
 
@@ -39,8 +40,8 @@ class _SplashViewBodyState extends State<SplashViewBody>
       //   transition: Transition.rightToLeftWithFade,
       //   duration: kTransitionDuration,
       // );
-       if (!mounted) return;
-      //GoRouter.of(context).go(kHomeView);
+      if (!mounted) return;
+      GoRouter.of(context).go(kHomeView);
     });
   }
 

@@ -21,16 +21,12 @@ AnimationBundle initSlidingAnimation(TickerProvider vsync) {
   final slidingAnimation = Tween<Offset>(
     begin: const Offset(0, 2),
     end: Offset.zero,
-  ).animate(
-    CurvedAnimation(parent: controller, curve: Curves.fastOutSlowIn),
-  );
+  ).animate(CurvedAnimation(parent: controller, curve: Curves.fastOutSlowIn));
 
   final imageAnimation = Tween<Offset>(
     begin: const Offset(0, -2),
     end: Offset.zero,
-  ).animate(
-    CurvedAnimation(parent: controller, curve: Curves.easeOut),
-  );
+  ).animate(CurvedAnimation(parent: controller, curve: Curves.easeOut));
 
   controller.forward();
 

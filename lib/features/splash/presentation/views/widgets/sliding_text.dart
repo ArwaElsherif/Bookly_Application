@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-
 class SlidingText extends StatelessWidget {
   const SlidingText({
     super.key,
@@ -14,12 +13,12 @@ class SlidingText extends StatelessWidget {
   Widget build(BuildContext context) {
     return AnimatedBuilder(
       animation: animationController,
-      builder: (context, _){
-      return SlideTransition(
-        position: slidingAnimation,
-        child: Text('Read Free Books', textAlign: TextAlign.center),
-      );
-      }
+      builder: (context, _) {
+        return SlideTransition(
+          position: slidingAnimation,
+          child: Text('Read Free Books', textAlign: TextAlign.center),
+        );
+      },
     );
   }
 }
