@@ -1,10 +1,15 @@
 import 'package:flutter/material.dart';
+import 'widgets/home_body_view.dart';
 
 class HomeView extends StatelessWidget {
   const HomeView({super.key});
-
   @override
-  Widget build(BuildContext context) {
-    return const Scaffold();
+ Widget build(BuildContext context) {
+    return Scaffold(
+      body: SafeArea(child: Padding(
+        padding: const EdgeInsets.only(left: 20),
+        child: HomeBodyView(),
+      )),
+    );
   }
 }
